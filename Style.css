@@ -1,0 +1,86 @@
+html{
+    box-sizing: border-box;
+    height: 100%;
+
+}
+*, *:before, *:after{
+    box-sizing: inherit;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    height: inherit;
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-display: swap;
+    justify-content: center;
+    background: linear-gradient(50deg, #19eb19 , #fc7d74 , #f36929 );
+} 
+
+
+.class-button-row{
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.calc-button{
+    background-color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    flex: 1;
+    font-size: 18px;
+    margin: 5px;
+    padding: 15px;
+    transition: background-color 0.3s;
+}
+.calc-button:last-child{
+    margin-right: 0;
+    backdrop-filter: blur(5.5px);
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius:10px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    color:#fff;
+    background: #d72880;
+}
+
+.calc-button:last-child:hover{
+    background-color: inherit;
+    color:inherit;
+}
+.calc-button:hover{
+    background-color: #e0e0e0;
+}
+
+
+
+
+
+
+
+
+
+.wrapper{
+
+    background-color: #f3f3f3a6;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.61);
+    padding: 20px;
+    width: 400px;
+    
+}
+
+.screen{
+    background-color: #ffffff;
+    border-radius: 5px;
+    font-size: 32px;
+    margin-bottom: 20px;
+    padding: 10px;
+    text-align: right;
+    height: 60px;
+}
+
